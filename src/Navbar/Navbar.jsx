@@ -29,7 +29,7 @@ const Menulinks = [
 const Navbar = () => {
     return (
         <div className=' shadow-lg dark:bg-black dark:text-white relative duration-300 transition-all'>
-            <div className='px-18  '>
+            <div className='px-3 sm:px-18  '>
                 <div className='flex items-center justify-between  '>
                     {/* company name */}
                     <div className=''>
