@@ -75,8 +75,8 @@ const Footer = () => {
 
 </div>
 {/* third section */}
-<div className=" mb-6 flex items-start">
-    <div className='ml-10'>
+<div className=" mb-6 flex items-start  sm:block">
+    <div className='hidden sm:block ml-10'>
     <h3 className=" text-lg sm:text-2xl font-semibold mb-2">Important Links</h3>
 {footerdata.map((item)=>{
     return(

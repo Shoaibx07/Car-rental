@@ -5,7 +5,7 @@ import image2 from "../assets/categorey/categorey2.webp"
 
 const Banner2 = () => {
     return (
-        <div className="px-15 py-6 dark:bg-black dark:text-white ">
+        <div className="px-5 sm:px-15 py-6 dark:bg-black dark:text-white ">
             <div className='mx-auto  px-4  rounded-xl bg-gray-600 duration-300 ' >
                 <div className="grid grid-cols-1 sm:grid-cols-2  group  gap-4 py-4 ">
                     <div className=" overflow-hidden container    ">
