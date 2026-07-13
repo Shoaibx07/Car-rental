@@ -1,6 +1,6 @@
 import React from 'react'
-import image from '../assets/hero/hero.car.png'
-import imagedark from '../assets/hero/darkcar.png'
+import image from '../assets/hero/hero.car.webp'
+import imagedark from '../assets/hero/darkcar.webp'
 
 import Button from '../Shared/Button'
 const herodata = [

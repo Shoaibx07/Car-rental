@@ -1,7 +1,7 @@
 import React from "react";
-import Image from "../assets/hero/hero2car.png";
-import image2 from "../assets/categorey/categorey2.png";
-import image3 from "../assets/categorey/categorey3.png";
+import Image from "../assets/hero/hero2car.webp";
+import image2 from "../assets/categorey/categorey2.webp";
+import image3 from "../assets/categorey/categorey3.webp";
 
 const cars = [
   {

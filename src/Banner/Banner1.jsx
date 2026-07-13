@@ -1,7 +1,7 @@
 import React from "react";
-import banner from "../assets/banner/banner.png";
-import google from "../assets/banner/google.png";
-import appstore from "../assets/banner/appstore.png";
+import banner from "../assets/banner/banner.webp";
+import google from "../assets/banner/google.webp";
+import appstore from "../assets/banner/appstore.webp";
 
 const Banner1 = () => {
   return (

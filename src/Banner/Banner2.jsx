@@ -1,7 +1,7 @@
 import React from 'react'
 import Button from '../Shared/Button'
-import Image from "../assets/hero/hero2car.png"
-import image2 from "../assets/categorey/categorey2.png"
+import Image from "../assets/hero/hero2car.webp"
+import image2 from "../assets/categorey/categorey2.webp"
 
 const Banner2 = () => {
     return (

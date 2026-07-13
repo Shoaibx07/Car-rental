@@ -1,7 +1,7 @@
 import React from 'react'
-import image from '../assets/hero/hero.car.png'
-import imagedark from '../assets/hero/darkcar.png'
-import imagedark2 from '../assets/hero/hero2car.png'
+import image from '../assets/hero/hero.car.webp'
+import imagedark from '../assets/hero/darkcar.webp'
+import imagedark2 from '../assets/hero/hero2car.webp'
 
 
 import Button from '../Shared/Button'
